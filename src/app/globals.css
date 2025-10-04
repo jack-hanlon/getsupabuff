@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Dark mode styling for Algolia InstantSearch widgets */
+.ais-SearchBox {
+  margin-bottom: 1rem;
+}
+
+.ais-SearchBox-form {
+  position: relative;
+}
+
+.ais-SearchBox-input {
+  width: 100%;
+  /* padding: 0.75rem 1rem; */
+  /* padding-right: 2.5rem; */
+  background-color: #21371f;
+  border: 1px solid #375137;
+  border-radius: 0.5rem;
+  color: #f9fafb;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.ais-SearchBox-input:focus {
+  outline: none;
+  border-color: #3bf64b;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.ais-SearchBox-input::placeholder {
+  color: #9daf9c;
+}
+
+.ais-SearchBox-submit {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #9caf9c;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.ais-SearchBox-submit:hover {
+  color: #f9fbf9;
+}
+
+.ais-SearchBox-reset {
+  position: absolute;
+  right: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #9caf9c;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.ais-SearchBox-reset:hover {
+  color: #f9fbf9;
+}
+
+/* Hits container styling */
+.ais-Hits {
+  margin-top: 1rem;
+}
+
+.ais-Hits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ais-Hits-item {
+  background-color: #1f3721;
+  border: 1px solid #375139;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.ais-Hits-item:hover {
+  background-color: #375138;
+  border-color: #4c634b;
+}
+
+.ais-Hits-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Loading state */
+.ais-Hits--empty {
+  text-align: center;
+  color: #9caf9d;
+  padding: 2rem;
+}
+
+/* Search result items styling */
+.search-result-item {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.search-result-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Line clamp utility for description text */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .ais-SearchBox-input {
+    font-size: 0.875rem;
+    padding: 0.625rem 0.875rem;
+    padding-right: 2.25rem;
+  }
+  
+  .ais-Hits-item {
+    padding: 0.75rem;
+  }
+  
+  .search-result-item {
+    padding: 0.75rem;
+  }
+}

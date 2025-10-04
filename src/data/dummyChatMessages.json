@@ -1,0 +1,32 @@
+[
+  {
+    "id": "msg-1",
+    "type": "agent",
+    "message": "Hi there! I'm Proxima AI, your personal fitness assistant. I can help you with workout planning, nutrition advice, and tracking your progress. What would you like to know?",
+    "timestamp": "2025-07-31T09:00:00.000Z"
+  },
+  {
+    "id": "msg-2",
+    "type": "user",
+    "message": "Hey! Can you tell me about my workout schedule for this week?",
+    "timestamp": "2025-07-31T09:01:00.000Z"
+  },
+  {
+    "id": "msg-3",
+    "type": "agent",
+    "message": "Great question! Looking at your calendar, you have some excellent workouts planned:\n\n• **Monday (Jul 28)**: Push Day - Upper Body (75 min)\n• **Wednesday (Jul 30)**: Pull Day - Back & Biceps (85 min)\n• **Friday (Aug 1)**: Leg Day - Quads Focus (95 min)\n• **Saturday (Aug 3)**: HIIT Cardio (30 min)\n• **Monday (Aug 5)**: Upper Body Strength (90 min)\n\nYou've got a nice balance of strength training and cardio. How are you feeling about this schedule?",
+    "timestamp": "2025-07-31T09:01:30.000Z"
+  },
+  {
+    "id": "msg-4",
+    "type": "user",
+    "message": "That looks good! I'm a bit concerned about the leg day though - 95 minutes seems really long. Any suggestions?",
+    "timestamp": "2025-07-31T09:02:15.000Z"
+  },
+  {
+    "id": "msg-5",
+    "type": "agent",
+    "message": "You're absolutely right to think about workout duration! 95 minutes is quite intensive. Here are some ways to optimize your leg day:\n\n**Option 1: Reduce Rest Times**\n• Drop rest between sets from 3-4 minutes to 2-3 minutes\n• This could save you 15-20 minutes\n\n**Option 2: Superset Exercises**\n• Pair Bulgarian split squats with walking lunges\n• Reduces total time while maintaining intensity\n\n**Option 3: Focus on Compound Movements**\n• Prioritize squats and reduce accessory work\n• Target 60-75 minutes instead\n\nWhich approach sounds most appealing to you?",
+    "timestamp": "2025-07-31T09:03:00.000Z"
+  }
+]

@@ -1,0 +1,768 @@
+[
+  {
+    "id": "workout-1",
+    "title": "Push Day - Upper Body",
+    "date": "2025-10-06T10:00:00.000Z",
+    "duration": 75,
+    "exercises": [
+      {
+        "name": "Bench Press",
+        "notes": "Focus on controlled movement",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 135,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 155,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 175,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Overhead Press",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 95,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 105,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 115,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Dips",
+        "notes": "Bodyweight + added weight if needed",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 15,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 12,
+            "weight": 25,
+            "restTime": 60
+          },
+          {
+            "setNumber": 3,
+            "reps": 10,
+            "weight": 35,
+            "restTime": 90
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-2",
+    "title": "Pull Day - Back & Biceps",
+    "date": "2025-10-08T14:30:00.000Z",
+    "duration": 85,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "notes": "Conventional stance, focus on form",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 6,
+            "weight": 275,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 4,
+            "weight": 315,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Pull-ups",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 25,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 35,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Barbell Rows",
+        "notes": "Pendlay rows - dead stop each rep",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 135,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 155,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 175,
+            "restTime": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-3",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-10T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-4",
+    "title": "HIIT Cardio",
+    "date": "2025-10-13T10:00:00.000Z",
+    "duration": 30,
+    "exercises": [
+      {
+        "name": "Burpees",
+        "notes": "30 seconds on, 30 seconds rest",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "restTime": 30
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "restTime": 30
+          },
+          {
+            "setNumber": 3,
+            "reps": 11,
+            "restTime": 30
+          },
+          {
+            "setNumber": 4,
+            "reps": 9,
+            "restTime": 60
+          }
+        ]
+      },
+      {
+        "name": "Mountain Climbers",
+        "notes": "30 seconds on, 30 seconds rest",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 24,
+            "restTime": 30
+          },
+          {
+            "setNumber": 2,
+            "reps": 22,
+            "restTime": 30
+          },
+          {
+            "setNumber": 3,
+            "reps": 20,
+            "restTime": 30
+          },
+          {
+            "setNumber": 4,
+            "reps": 18,
+            "restTime": 60
+          }
+        ]
+      },
+      {
+        "name": "Jump Squats",
+        "notes": "Explosive movement, land softly",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 15,
+            "restTime": 30
+          },
+          {
+            "setNumber": 2,
+            "reps": 12,
+            "restTime": 30
+          },
+          {
+            "setNumber": 3,
+            "reps": 10,
+            "restTime": 30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-5",
+    "title": "Upper Body Strength",
+    "date": "2025-10-15T16:00:00.000Z",
+    "duration": 90,
+    "exercises": [
+      {
+        "name": "Incline Barbell Press",
+        "notes": "45-degree angle, controlled tempo",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 115,
+            "restTime": 120
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 135,
+            "restTime": 120
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 155,
+            "restTime": 150
+          }
+        ]
+      },
+      {
+        "name": "Weighted Chin-ups",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 8,
+            "weight": 25,
+            "restTime": 120
+          },
+          {
+            "setNumber": 2,
+            "reps": 6,
+            "weight": 35,
+            "restTime": 120
+          },
+          {
+            "setNumber": 3,
+            "reps": 4,
+            "weight": 45,
+            "restTime": 150
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-6",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-17T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-7",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-20T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-8",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-22T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-9",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-24T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout-10",
+    "title": "Leg Day - Quads Focus",
+    "date": "2025-10-04T10:00:00.000Z",
+    "duration": 95,
+    "exercises": [
+      {
+        "name": "Back Squats",
+        "notes": "High bar position, ATG depth",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 10,
+            "weight": 185,
+            "restTime": 180
+          },
+          {
+            "setNumber": 2,
+            "reps": 8,
+            "weight": 225,
+            "restTime": 180
+          },
+          {
+            "setNumber": 3,
+            "reps": 6,
+            "weight": 255,
+            "restTime": 240
+          },
+          {
+            "setNumber": 4,
+            "reps": 4,
+            "weight": 275,
+            "restTime": 240
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "notes": "Rear foot elevated, focus on front leg",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 12,
+            "weight": 40,
+            "restTime": 90
+          },
+          {
+            "setNumber": 2,
+            "reps": 10,
+            "weight": 50,
+            "restTime": 90
+          },
+          {
+            "setNumber": 3,
+            "reps": 8,
+            "weight": 60,
+            "restTime": 120
+          }
+        ]
+      },
+      {
+        "name": "Walking Lunges",
+        "sets": [
+          {
+            "setNumber": 1,
+            "reps": 20,
+            "weight": 30,
+            "restTime": 60
+          },
+          {
+            "setNumber": 2,
+            "reps": 20,
+            "weight": 40,
+            "restTime": 60
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "program-1",
+    "title": "Push Pull Legs",
+    "description": "A classic 6-day training split focusing on push movements, pull movements, and legs",
+    "duration": "6 weeks",
+    "difficulty": "Intermediate",
+    "workoutsPerWeek": 6,
+    "estimatedTimePerWorkout": 75,
+    "category": "Strength Training",
+    "image": "/programs/push-pull-legs.jpg",
+    "tags": ["Strength", "Muscle Building", "6-Day Split"],
+    "isRecommended": true,
+    "isSaved": false,
+    "rating": 4.8,
+    "completedBy": 12500,
+    "overview": "The Push Pull Legs split is one of the most effective training methodologies for intermediate to advanced lifters. This program systematically targets all major muscle groups while allowing optimal recovery time.",
+    "goals": [
+      "Build muscle mass and strength",
+      "Improve training consistency",
+      "Develop balanced physique",
+      "Increase workout intensity"
+    ],
+    "schedule": {
+      "week": [
+        {
+          "day": "Monday",
+          "workout": "Push - Chest, Shoulders, Triceps",
+          "duration": 75
+        },
+        { "day": "Tuesday", "workout": "Pull - Back, Biceps", "duration": 70 },
+        {
+          "day": "Wednesday",
+          "workout": "Legs - Quads, Hamstrings, Glutes, Calves",
+          "duration": 80
+        },
+        {
+          "day": "Thursday",
+          "workout": "Push - Chest, Shoulders, Triceps",
+          "duration": 75
+        },
+        { "day": "Friday", "workout": "Pull - Back, Biceps", "duration": 70 },
+        {
+          "day": "Saturday",
+          "workout": "Legs - Quads, Hamstrings, Glutes, Calves",
+          "duration": 80
+        },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": ["Barbell", "Dumbbells", "Cable Machine", "Pull-up Bar"],
+    "trainer": {
+      "name": "Alex Johnson",
+      "credentials": "NASM-CPT, CSCS",
+      "experience": "8 years"
+    }
+  },
+  {
+    "id": "program-2",
+    "title": "HIIT Cardio Blast",
+    "description": "High-intensity interval training program designed to burn fat and improve cardiovascular health",
+    "duration": "4 weeks",
+    "difficulty": "Beginner",
+    "workoutsPerWeek": 4,
+    "estimatedTimePerWorkout": 30,
+    "category": "Cardio",
+    "image": "/programs/hiit-cardio.jpg",
+    "tags": ["HIIT", "Fat Loss", "Cardio", "Bodyweight"],
+    "isRecommended": true,
+    "isSaved": true,
+    "rating": 4.6,
+    "completedBy": 8900,
+    "overview": "Transform your fitness with this intensive HIIT program. Combining bodyweight exercises with cardio intervals, this program maximizes calorie burn in minimal time.",
+    "goals": [
+      "Burn fat efficiently",
+      "Improve cardiovascular endurance",
+      "Boost metabolism",
+      "Build functional fitness"
+    ],
+    "schedule": {
+      "week": [
+        { "day": "Monday", "workout": "Full Body HIIT", "duration": 30 },
+        {
+          "day": "Tuesday",
+          "workout": "Rest or Light Activity",
+          "duration": 0
+        },
+        { "day": "Wednesday", "workout": "Upper Body HIIT", "duration": 30 },
+        {
+          "day": "Thursday",
+          "workout": "Rest or Light Activity",
+          "duration": 0
+        },
+        { "day": "Friday", "workout": "Lower Body HIIT", "duration": 30 },
+        { "day": "Saturday", "workout": "Full Body HIIT", "duration": 30 },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": ["None - Bodyweight Only"],
+    "trainer": {
+      "name": "Maria Rodriguez",
+      "credentials": "ACSM-CPT, HIIT Specialist",
+      "experience": "6 years"
+    }
+  },
+  {
+    "id": "program-3",
+    "title": "Strength Foundations",
+    "description": "Perfect for beginners looking to build a solid foundation in strength training",
+    "duration": "8 weeks",
+    "difficulty": "Beginner",
+    "workoutsPerWeek": 3,
+    "estimatedTimePerWorkout": 60,
+    "category": "Strength Training",
+    "image": "/programs/strength-foundations.jpg",
+    "tags": ["Beginner", "Strength", "Full Body", "Foundation"],
+    "isRecommended": true,
+    "isSaved": false,
+    "rating": 4.9,
+    "completedBy": 15600,
+    "overview": "Start your strength training journey with proper form and progressive overload. This program teaches fundamental movements while building strength safely and effectively.",
+    "goals": [
+      "Learn proper exercise form",
+      "Build base strength",
+      "Establish consistent routine",
+      "Prepare for advanced programs"
+    ],
+    "schedule": {
+      "week": [
+        { "day": "Monday", "workout": "Full Body Strength A", "duration": 60 },
+        { "day": "Tuesday", "workout": "Rest", "duration": 0 },
+        {
+          "day": "Wednesday",
+          "workout": "Full Body Strength B",
+          "duration": 60
+        },
+        { "day": "Thursday", "workout": "Rest", "duration": 0 },
+        { "day": "Friday", "workout": "Full Body Strength C", "duration": 60 },
+        {
+          "day": "Saturday",
+          "workout": "Rest or Light Activity",
+          "duration": 0
+        },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": ["Barbell", "Dumbbells", "Bench", "Squat Rack"],
+    "trainer": {
+      "name": "David Chen",
+      "credentials": "NSCA-CSCS, Starting Strength Coach",
+      "experience": "10 years"
+    }
+  },
+  {
+    "id": "program-4",
+    "title": "Athletic Performance",
+    "description": "Sport-specific training program designed to enhance athletic performance and power",
+    "duration": "12 weeks",
+    "difficulty": "Advanced",
+    "workoutsPerWeek": 5,
+    "estimatedTimePerWorkout": 90,
+    "category": "Athletic Training",
+    "image": "/programs/athletic-performance.jpg",
+    "tags": ["Athletic", "Power", "Speed", "Agility"],
+    "isRecommended": false,
+    "isSaved": true,
+    "rating": 4.7,
+    "completedBy": 3200,
+    "overview": "Elevate your athletic performance with this comprehensive training program. Combines strength, power, speed, and agility training for serious athletes.",
+    "goals": [
+      "Increase explosive power",
+      "Improve speed and agility",
+      "Enhance athletic performance",
+      "Reduce injury risk"
+    ],
+    "schedule": {
+      "week": [
+        { "day": "Monday", "workout": "Power & Strength", "duration": 90 },
+        { "day": "Tuesday", "workout": "Speed & Agility", "duration": 75 },
+        { "day": "Wednesday", "workout": "Upper Body Power", "duration": 85 },
+        {
+          "day": "Thursday",
+          "workout": "Plyometrics & Conditioning",
+          "duration": 80
+        },
+        {
+          "day": "Friday",
+          "workout": "Sport-Specific Training",
+          "duration": 90
+        },
+        { "day": "Saturday", "workout": "Recovery & Mobility", "duration": 45 },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": [
+      "Olympic Barbell",
+      "Plyometric Boxes",
+      "Agility Ladder",
+      "Medicine Balls",
+      "Resistance Bands"
+    ],
+    "trainer": {
+      "name": "Sarah Williams",
+      "credentials": "CSCS, USAW-L1, FMS",
+      "experience": "12 years"
+    }
+  },
+  {
+    "id": "program-5",
+    "title": "Yoga Flow & Flexibility",
+    "description": "Gentle yoga program focused on improving flexibility, balance, and mindfulness",
+    "duration": "6 weeks",
+    "difficulty": "Beginner",
+    "workoutsPerWeek": 4,
+    "estimatedTimePerWorkout": 45,
+    "category": "Yoga & Flexibility",
+    "image": "/programs/yoga-flow.jpg",
+    "tags": ["Yoga", "Flexibility", "Mindfulness", "Recovery"],
+    "isRecommended": false,
+    "isSaved": true,
+    "rating": 4.5,
+    "completedBy": 7800,
+    "overview": "Discover the benefits of yoga with this beginner-friendly program. Improve flexibility, balance, and mental well-being through guided yoga flows and meditation.",
+    "goals": [
+      "Improve flexibility and mobility",
+      "Enhance balance and coordination",
+      "Reduce stress and anxiety",
+      "Build mind-body connection"
+    ],
+    "schedule": {
+      "week": [
+        { "day": "Monday", "workout": "Morning Flow", "duration": 45 },
+        { "day": "Tuesday", "workout": "Rest", "duration": 0 },
+        { "day": "Wednesday", "workout": "Strength & Balance", "duration": 45 },
+        { "day": "Thursday", "workout": "Rest", "duration": 0 },
+        { "day": "Friday", "workout": "Flexibility Focus", "duration": 45 },
+        { "day": "Saturday", "workout": "Restorative Yoga", "duration": 45 },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": ["Yoga Mat", "Yoga Blocks", "Yoga Strap"],
+    "trainer": {
+      "name": "Emma Thompson",
+      "credentials": "RYT-500, Meditation Instructor",
+      "experience": "7 years"
+    }
+  },
+  {
+    "id": "program-6",
+    "title": "Powerlifting Prep",
+    "description": "Specialized program for powerlifting competition preparation focusing on squat, bench, and deadlift",
+    "duration": "16 weeks",
+    "difficulty": "Advanced",
+    "workoutsPerWeek": 4,
+    "estimatedTimePerWorkout": 120,
+    "category": "Powerlifting",
+    "image": "/programs/powerlifting-prep.jpg",
+    "tags": ["Powerlifting", "Competition", "Squat", "Bench", "Deadlift"],
+    "isRecommended": false,
+    "isSaved": false,
+    "rating": 4.9,
+    "completedBy": 1800,
+    "overview": "Prepare for powerlifting competition with this comprehensive 16-week program. Periodized training to peak your squat, bench press, and deadlift for competition day.",
+    "goals": [
+      "Maximize squat, bench, and deadlift",
+      "Perfect competition technique",
+      "Peak for competition day",
+      "Build mental toughness"
+    ],
+    "schedule": {
+      "week": [
+        { "day": "Monday", "workout": "Squat Focus", "duration": 120 },
+        { "day": "Tuesday", "workout": "Bench Press Focus", "duration": 100 },
+        { "day": "Wednesday", "workout": "Rest", "duration": 0 },
+        { "day": "Thursday", "workout": "Deadlift Focus", "duration": 120 },
+        { "day": "Friday", "workout": "Accessory Work", "duration": 90 },
+        { "day": "Saturday", "workout": "Rest", "duration": 0 },
+        { "day": "Sunday", "workout": "Rest", "duration": 0 }
+      ]
+    },
+    "equipment": [
+      "Power Rack",
+      "Olympic Barbell",
+      "Competition Plates",
+      "Bench",
+      "Deadlift Platform"
+    ],
+    "trainer": {
+      "name": "Mike Anderson",
+      "credentials": "USAPL Certified, Elite Powerlifter",
+      "experience": "15 years"
+    }
+  }
+]
